@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr Basit Mehmood — Doctor of Physical Therapy (Final Year)</title>
+<meta name="description" content="Dr Basit Mehmood — final-year Doctor of Physical Therapy student from Faisalabad, Pakistan. Clinical experience at Aziz Fatima Hospital, content creator, and builder of Belvoria Outlet (109 free online tools)." />
+<meta property="og:title" content="Dr Basit Mehmood — Doctor of Physical Therapy" />
+<meta property="og:description" content="Final-year DPT student, clinical experience at Aziz Fatima Hospital, content creator and builder of Belvoria Outlet." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0B0B0D; --card:#141417; --card2:#1A1A1E; --gold:#E3A81C; --gold-soft:#F0BC3A;
+    --crimson:#C8102E; --text:#F5F1E8; --muted:#A8A29A; --border:#2A2A2E; --gold-border:#3A2F14;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  .serif{font-family:"Playfair Display",Georgia,"Times New Roman",serif}
+
+  /* Hero — powerful start */
+  header{padding:76px 0 52px;text-align:center;border-bottom:1px solid var(--border)}
+  .avatar{width:112px;height:112px;border-radius:50%;background:linear-gradient(135deg,#E3A81C,#B97F0A);display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",Georgia,serif;font-size:56px;font-weight:800;color:#0B0B0D;margin:0 auto 26px;box-shadow:0 0 0 4px #26262B,0 12px 32px rgba(227,168,28,.18)}
+  h1{font-family:"Playfair Display",Georgia,serif;font-size:52px;line-height:1.1;letter-spacing:-.5px;font-weight:800}
+  h1 span{color:var(--gold)}
+  .gold-rule{width:72px;height:3px;background:var(--gold);border-radius:2px;margin:20px auto 0}
+  .subtitle{font-size:20px;color:var(--text);margin-top:18px;font-weight:600}
+  .tagline{font-size:16px;color:var(--muted);margin-top:8px;letter-spacing:.4px}
+  .meta{margin-top:18px;color:var(--muted);font-size:15px}
+  .meta b{color:var(--text);font-weight:600}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;justify-content:center}
+  .btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--gold)}
+  .btn-gold{background:var(--gold);color:#0B0B0D}
+  .btn-gold:hover{background:var(--gold-soft);text-decoration:none}
+  .btn-ghost{color:var(--gold);background:transparent}
+  .btn-ghost:hover{background:#1A1A1E;text-decoration:none}
+
+  nav{padding:16px 0;border-bottom:1px solid var(--border);position:sticky;top:0;background:rgba(11,11,13,.96);backdrop-filter:blur(6px);z-index:10}
+  nav .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+  nav a{color:var(--muted);font-size:15px;font-weight:600}
+  nav a:hover{color:var(--gold);text-decoration:none}
+
+  /* Sections — generous spacing */
+  section{padding:56px 0;border-bottom:1px solid var(--border)}
+  h2{font-family:"Playfair Display",Georgia,serif;font-size:30px;margin-bottom:8px;font-weight:700}
+  h2::after{content:"";display:block;width:48px;height:3px;background:var(--gold);margin-top:12px;border-radius:2px}
+  .lead{color:var(--muted);margin-top:16px;font-size:17px;max-width:780px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+  .card{background:var(--card);border:1px solid var(--gold-border);border-radius:var(--radius);padding:24px 26px}
+  .card h3{font-size:18px;margin-bottom:4px}
+  .card .when{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+  .card p{color:var(--muted);font-size:15px;margin-top:10px}
+  .card .org{color:var(--text);font-weight:600;font-size:15px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .chip{background:var(--card2);border:1px solid var(--border);border-radius:999px;padding:8px 16px;font-size:14px}
+  .chip b{color:var(--gold);font-weight:600}
+  .langs{margin-top:24px}
+  .lang{margin-bottom:16px}
+  .lang .row{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+  .bar{height:8px;background:var(--card2);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,#E3A81C,#F0BC3A);border-radius:99px}
+
+  /* Contact — right after About */
+  .contact-box{background:var(--card);border:1px solid var(--gold-border);border-radius:var(--radius);padding:28px;margin-top:26px}
+  .contact-box p{color:var(--muted);font-size:16px;margin-bottom:10px}
+  .contact-box p:last-child{margin-bottom:0}
+  .contact-box p b{color:var(--text)}
+
+  /* Education timeline */
+  .timeline{position:relative;margin-top:30px;padding-left:30px;border-left:2px solid var(--gold)}
+  .timeline-item{position:relative;padding-bottom:34px}
+  .timeline-item:last-child{padding-bottom:0}
+  .timeline-item::before{content:"";position:absolute;left:-37px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--bg)}
+  .timeline-item h3{font-size:19px}
+  .timeline-item .org{color:var(--text);font-weight:600;font-size:15px}
+  .timeline-item p{color:var(--muted);font-size:15px;margin-top:6px;max-width:720px}
+  .grade{display:inline-block;background:rgba(227,168,28,.16);color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.4px;padding:3px 11px;border-radius:99px;margin-left:8px;vertical-align:middle}
+  .pill{display:inline-block;background:rgba(227,168,28,.16);color:var(--gold);font-size:12.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:3px 10px;border-radius:99px;margin-left:8px;vertical-align:middle}
+
+  /* Projects */
+  .project{display:flex;flex-direction:column;gap:8px}
+  .project .tag{align-self:flex-start;background:rgba(227,168,28,.14);color:var(--gold);font-size:12.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:4px 10px;border-radius:99px}
+  .project p{color:var(--muted);font-size:15px}
+
+  /* Socials */
+  .socials{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:26px}
+  .soc{background:var(--card);border:1px solid var(--gold-border);border-radius:var(--radius);padding:18px 20px;display:block;color:var(--text)}
+  .soc:hover{border-color:var(--gold);text-decoration:none}
+  .soc .name{font-weight:700;font-size:15.5px}
+  .soc .handle{color:var(--muted);font-size:14px}
+
+  /* CV + print */
+  button{font-family:inherit;cursor:pointer}
+  .cv-card{background:var(--card);border:1px solid var(--gold-border);border-radius:var(--radius);padding:28px;margin-top:26px}
+  .cv-card h3{font-size:17px;margin:20px 0 4px}
+  .cv-card h3:first-child{margin-top:0}
+  .cv-card p,.cv-card li{color:var(--muted);font-size:15px}
+  .cv-card ul{padding-left:20px}
+  footer{padding:32px 0 44px;color:var(--muted);font-size:14px;text-align:center}
+  @media print{nav,.cta-row,.btn,footer{display:none!important}body{background:#fff;color:#000}section{border-bottom:1px solid #ddd}.card,.cv-card,.contact-box,.soc{background:#fff;border-color:#ddd}}
+  @media (max-width:640px){
+    h1{font-size:36px}
+    header{padding:56px 0 40px}
+    .avatar{width:92px;height:92px;font-size:46px}
+    .grid{grid-template-columns:1fr}
+    section{padding:44px 0}
+    h2{font-size:26px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="avatar">B</div>
+    <h1>Dr Basit <span>Mehmood</span></h1>
+    <div class="gold-rule"></div>
+    <p class="subtitle">Doctor of Physical Therapy (Final Year)</p>
+    <p class="tagline">Rehabilitation &middot; Patient-Centred Care &middot; Digital Health</p>
+    <p class="meta"><b>Faisalabad, Pakistan</b> &nbsp;&middot;&nbsp; <a href="mailto:basitmehmood382@gmail.com">basitmehmood382@gmail.com</a> &nbsp;&middot;&nbsp; <a href="tel:+923330620068">+92 333 0620068</a></p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="#contact">Get in Touch</a>
+      <a class="btn btn-ghost" href="#projects">View My Work</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#cv">CV</a>
+    <a href="#social">Social Media</a>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="lead">Dedicated and detail-oriented final-year Doctor of Physical Therapy (DPT) student with hands-on clinical exposure in hospital settings. I have a strong foundation in patient care, rehabilitation workflows, and clinical assessment &mdash; complemented by modern digital content creation and automation skills. I am committed to evidence-based, patient-centred care and to delivering reliable, high-standard professional work.</p>
+  <div class="chips">
+    <span class="chip">Documentary</span>
+    <span class="chip">Healthcare Technology</span>
+    <span class="chip">Exploring New Knowledge</span>
+    <span class="chip">Social Media Trends</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-box">
+    <p><b>Email:</b> <a href="mailto:basitmehmood382@gmail.com">basitmehmood382@gmail.com</a></p>
+    <p><b>Website:</b> <a href="https://belvoriaoutlet.shop" target="_blank" rel="noopener">belvoriaoutlet.shop</a></p>
+    <p><b>Phone / WhatsApp:</b> <a href="tel:+923330620068">+92 333 0620068</a> &nbsp;&middot;&nbsp; <a href="https://wa.me/923330620068" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+    <p><b>Location:</b> Faisalabad, Pakistan</p>
+    <p><b>Business:</b> <a href="mailto:belvoriaoutlet.shop@gmail.com">belvoriaoutlet.shop@gmail.com</a></p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <p class="lead">My academic journey &mdash; from Matriculation to Doctor of Physical Therapy.</p>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="when">2016 &ndash; 2018</div>
+      <h3>Matriculation (Science)<span class="grade">A+ Grade</span></h3>
+      <div class="org">Faisalabad, Pakistan</div>
+      <p>Science stream &mdash; biology, chemistry and physics. The foundation of my journey into healthcare.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="when">2019 &ndash; 2021</div>
+      <h3>F.Sc (Pre-Medical)<span class="grade">A+ Grade</span></h3>
+      <div class="org">Faisalabad, Pakistan</div>
+      <p>Pre-medical sciences &mdash; advanced biology, chemistry and physics, preparing for a career in medicine and rehabilitation.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="when">2022 &ndash; Present <span class="pill">Current</span></div>
+      <h3>Doctor of Physical Therapy (DPT)</h3>
+      <div class="org">LIMS Medical College, Faisalabad</div>
+      <p>Admitted in 2022. Final-year student with hands-on clinical training at Aziz Fatima Hospital &mdash; patient assessment, rehabilitation exercises and daily outpatient care.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="when">2025 &ndash; 2026</div>
+      <h3>Student Physical Therapist</h3>
+      <div class="org">Aziz Fatima Hospital, Faisalabad</div>
+      <p>Completed clinical rotations assisting senior physical therapists with patient assessments, rehabilitation exercises, and daily outpatient care.</p>
+    </div>
+    <div class="card">
+      <div class="when">2023 &ndash; Present</div>
+      <h3>Freelance Video Editor &amp; Content Creator</h3>
+      <div class="org">Remote / Self-Employed</div>
+      <p>Created and edited engaging digital videos and social media content with a focus on visual clarity and audience engagement.</p>
+    </div>
+    <div class="card">
+      <div class="when">2022 &ndash; 2024</div>
+      <h3>Academic Private Tutor</h3>
+      <div class="org">Faisalabad</div>
+      <p>Provided structured science tutoring to students, simplifying complex concepts and improving academic performance.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="chips">
+    <span class="chip"><b>Digital &amp; Technical</b></span>
+    <span class="chip">Content Creation</span>
+    <span class="chip">Website &amp; YouTube Automation</span>
+    <span class="chip">Social Media</span>
+    <span class="chip">Content Editing</span>
+  </div>
+  <div class="chips">
+    <span class="chip"><b>Interpersonal</b></span>
+    <span class="chip">Active Listening</span>
+    <span class="chip">Educational Tutoring</span>
+    <span class="chip">Professional Communication</span>
+  </div>
+  <div class="langs">
+    <div class="lang">
+      <div class="row"><span>Urdu</span><span>Native</span></div>
+      <div class="bar"><i style="width:100%"></i></div>
+    </div>
+    <div class="lang">
+      <div class="row"><span>English</span><span>Moderate</span></div>
+      <div class="bar"><i style="width:60%"></i></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card project">
+      <span class="tag">Web &middot; 109 Free Tools</span>
+      <h3>Belvoria Outlet</h3>
+      <p>A free collection of 109 online tools &mdash; compress images, merge PDFs, make invoices, check SEO and more. No sign-up, no watermark, files never leave your browser.</p>
+      <a href="https://belvoriaoutlet.shop" target="_blank" rel="noopener">belvoriaoutlet.shop &rarr;</a>
+    </div>
+    <div class="card project">
+      <span class="tag">YouTube &middot; Urdu</span>
+      <h3>Exposure</h3>
+      <p>Urdu expose channel &mdash; uncovering the truth behind scams, institutions and stories that matter, in a suspenseful documentary style.</p>
+      <a href="https://youtube.com/@exposure30" target="_blank" rel="noopener">@exposure30 &rarr;</a>
+    </div>
+    <div class="card project">
+      <span class="tag">Social Media &middot; Brand</span>
+      <h3>Social Media Handling</h3>
+      <p>Managing the Belvoria Outlet brand across YouTube, Reddit, Instagram, TikTok and Pinterest &mdash; professional profiles, daily content and audience growth for an international audience.</p>
+      <a href="#social">See all handles &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section id="cv">
+  <h2>Curriculum Vitae</h2>
+  <p class="lead">My complete CV on one page. Use the button below to print it or save it as a PDF.</p>
+  <div class="cta-row"><button class="btn btn-gold" onclick="window.print()">Print / Save CV as PDF</button></div>
+  <div class="cv-card">
+    <h3>Dr Basit Mehmood</h3>
+    <p>Doctor of Physical Therapy (Final Year) &middot; Faisalabad, Pakistan<br />basitmehmood382@gmail.com &middot; +92 333 0620068</p>
+    <h3>Profile</h3>
+    <p>Dedicated and detail-oriented final-year DPT student with hands-on clinical exposure in hospital settings. Strong foundation in patient care, rehabilitation workflows, and clinical assessment, complemented by modern digital content creation and automation skills.</p>
+    <h3>Education</h3>
+    <ul>
+      <li>DPT, LIMS Medical College, Faisalabad &mdash; 2022 to Present</li>
+      <li>F.Sc (Pre-Medical) &mdash; 2019 to 2021 &mdash; A+ Grade</li>
+      <li>Matriculation (Science) &mdash; 2016 to 2018 &mdash; A+ Grade</li>
+    </ul>
+    <h3>Experience</h3>
+    <ul>
+      <li>Student Physical Therapist, Aziz Fatima Hospital, Faisalabad &mdash; 2025 to 2026</li>
+      <li>Freelance Video Editor &amp; Content Creator &mdash; 2023 to Present</li>
+      <li>Academic Private Tutor, Faisalabad &mdash; 2022 to 2024</li>
+    </ul>
+    <h3>Skills</h3>
+    <p>Content Creation &middot; Website &amp; YouTube Automation &middot; Social Media &middot; Content Editing &middot; Active Listening &middot; Educational Tutoring &middot; Professional Communication</p>
+    <h3>Languages</h3>
+    <p>Urdu (Native) &middot; English (Moderate)</p>
+    <h3>Interests</h3>
+    <p>Documentary &middot; Healthcare Technology &middot; Exploring New Knowledge &amp; Social Media Trends</p>
+  </div>
+</section>
+
+<section id="social">
+  <h2>Social Media</h2>
+  <p class="lead">Find me and my work on these platforms.</p>
+  <div class="socials">
+    <a class="soc" href="https://youtube.com/@exposure30" target="_blank" rel="noopener"><div class="name">YouTube</div><div class="handle">@exposure30</div></a>
+    <a class="soc" href="https://www.instagram.com/belvoriaoutlet18/" target="_blank" rel="noopener"><div class="name">Instagram</div><div class="handle">@belvoriaoutlet18</div></a>
+    <a class="soc" href="https://www.tiktok.com/@thebelvoriaoutlet" target="_blank" rel="noopener"><div class="name">TikTok</div><div class="handle">@thebelvoriaoutlet</div></a>
+    <div class="soc"><div class="name">Facebook</div><div class="handle">Belvoria Outlet</div></div>
+    <a class="soc" href="https://www.reddit.com/user/BelvoriaOutlet/" target="_blank" rel="noopener"><div class="name">Reddit</div><div class="handle">u/BelvoriaOutlet</div></a>
+    <a class="soc" href="https://www.pinterest.com/belvoriaoutletshop/" target="_blank" rel="noopener"><div class="name">Pinterest</div><div class="handle">@belvoriaoutletshop</div></a>
+    <a class="soc" href="https://huggingface.co/BelvoriaOutlet" target="_blank" rel="noopener"><div class="name">Hugging Face</div><div class="handle">BelvoriaOutlet</div></a>
+    <a class="soc" href="https://github.com/basitmehmood151" target="_blank" rel="noopener"><div class="name">GitHub</div><div class="handle">basitmehmood151</div></a>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  &copy; 2026 Dr Basit Mehmood &middot; Faisalabad, Pakistan
+</footer>
+
+</body>
+</html>
